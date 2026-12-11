@@ -1,3 +1,7 @@
+[![make.fun](https://make.fun/badge/u-quiet-falcon-97-8854-when-the-mountain-calls-the-360c3890.svg)](https://make.fun/bounty/u-quiet-falcon-97-8854-when-the-mountain-calls-the-360c3890)
+[![rank](https://make.fun/badge/u-quiet-falcon-97-8854-when-the-mountain-calls-the-360c3890/longd487/u-quiet-falcon-97-8854-when-the-mountain-calls-the-360c3890/rank.svg)](https://make.fun/bounty/u-quiet-falcon-97-8854-when-the-mountain-calls-the-360c3890)
+[![reward](https://make.fun/badge/u-quiet-falcon-97-8854-when-the-mountain-calls-the-360c3890/longd487/u-quiet-falcon-97-8854-when-the-mountain-calls-the-360c3890/reward.svg)](https://make.fun/bounty/u-quiet-falcon-97-8854-when-the-mountain-calls-the-360c3890)
+
 # When the Mountain Calls
 
 An original ASCII roguelike for make.fun's `u-quiet-falcon-97-8854-when-the-mountain-calls-the-360c3890` bounty. A desktop browser game, plain static files under `game/`, no network request, no libraries.
@@ -28,3 +32,7 @@ Open `game/index.html` (or `node serve.ts`, then http://localhost:8080). Move wi
 ## Credits
 
 Art: original ASCII — When the Mountain Calls (2026). No external assets. Plain JS, no libraries. Built for the make.fun bounty `u-quiet-falcon-97-8854-when-the-mountain-calls-the-360c3890`.
+
+Bounty: [When the Mountain Calls — ASCII Roguelike](https://make.fun/bounty/u-quiet-falcon-97-8854-when-the-mountain-calls-the-360c3890)
+
+<sub>Entered on make.fun — When the Mountain Calls — ASCII Roguelike.</sub>
